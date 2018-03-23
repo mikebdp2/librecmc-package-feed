@@ -1,0 +1,6 @@
+Upstream checkout @ 655b02a54fda5e7407f3f18c99085427aeae50ff
+
+This was a quick pull from upstream for a demo. This branch might contain
+non-free programs or other programs that don't meet project standards. If you
+find such programs, please file a bug report against this or the librecmc 
+source repository.
