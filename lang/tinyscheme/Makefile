@@ -45,6 +45,7 @@ endef
 define Package/tinyscheme/description
 	TinyScheme is a lightweight Scheme interpreter that implements as large a
 	subset of R5RS as was possible without getting very large and complicated.
+        This package installs only the tinyscheme binary, not the shared library.
 endef
 
 define Build/Configure
