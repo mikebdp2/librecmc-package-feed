@@ -1,5 +1,5 @@
 --- a/makefile	2013-04-14 12:08:33.000000000 -0800
-+++ b/makefile	2018-05-15 09:36:27.877379450 -0800
++++ b/makefile	2018-05-23 07:18:29.251203367 -0800
 @@ -18,8 +18,8 @@
  #AR= echo
  
@@ -30,7 +30,14 @@
  
  # Cygwin
  #PLATFORM_FEATURES = -DUSE_STRLWR=0
-@@ -80,7 +81,7 @@
+@@ -74,13 +75,13 @@
+ 	$(CC) -I. -c $(DEBUG) $(FEATURES) $(DL_FLAGS) $<
+ 
+ $(LIBTARGET): $(OBJS)
+-	$(LD) $(LDFLAGS) $(OUT) $(OBJS) $(SYS_LIBS)
++	$(CC) $(LDFLAGS) $(OUT) $(OBJS) $(SYS_LIBS)
+ 
+ scheme$(EXE_EXT): $(OBJS)
  	$(CC) -o $@ $(DEBUG) $(OBJS) $(SYS_LIBS)
  
  $(STATICLIBTARGET): $(OBJS)
