@@ -1,0 +1,12 @@
+menu "Configuration"
+     depends on PACKAGE_tinyscheme
+
+config TINYSCHEME_SHARED_LIB
+       bool "Install shared library"
+       default n
+
+config TINYSCHEME_AR_LIB
+       bool "Install library archive file"
+       default n
+
+endmenu
