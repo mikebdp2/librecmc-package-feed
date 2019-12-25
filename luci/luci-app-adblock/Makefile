@@ -4,9 +4,9 @@
 include $(TOPDIR)/rules.mk
 
 LUCI_TITLE:=LuCI support for Adblock
-LUCI_DEPENDS:=+luci-compat +adblock +luci-lib-jsonc
+LUCI_DEPENDS:=+adblock +luci-lib-jsonc
 LUCI_PKGARCH:=all
 
-include ../../luci.mk
+include $(TOPDIR)/package/luci/luci.mk
 
 # call BuildPackage - OpenWrt buildroot signature
